@@ -126,6 +126,8 @@
                         sw.WriteLine(categorie);
                 }
             }
+
+
         }
     }
 }
